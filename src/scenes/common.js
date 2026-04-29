@@ -1,3 +1,4 @@
+console.log("Hello")
 import {homeclick} from "../assets/image";
 import {resolution} from "../metaInfo";
 import {transit} from "./transitionScene";
